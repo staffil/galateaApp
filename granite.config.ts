@@ -5,8 +5,8 @@ export default defineConfig({
   brand: {
     displayName: '갈라테아 AI',
     primaryColor: '#3182F6',
-    icon: "",
-    bridgeColorMode: 'basic',
+    icon: "https://storage.googleapis.com/galatea-ai-img/Group%2097.png",
+    bridgeColorMode: 'inverted',
   },
   web: {
     host: '192.168.3.223', // PC의 실제 IP
