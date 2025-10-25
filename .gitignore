@@ -28,3 +28,5 @@ galatea/media/
 .granite
 "node_modules/" 
 granite.config.tsnode_modules/ 
+
+.granite
